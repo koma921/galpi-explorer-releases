@@ -45,9 +45,16 @@ Get-FileHash .\GalpiExplorer-<버전>-net10.zip -Algorithm SHA256
 
 ## 포함된 구성 요소
 
-- .NET 런타임 (Microsoft, MIT 라이선스)
+- .NET 런타임 (Microsoft, MIT 라이선스): 라이선스와 고지는 묶음의 `licenses\` 폴더(`dotnet-*.txt`)에 있어요.
 - Everything 설치 파일 (voidtools, MIT 라이선스): 빠른 검색에 써요. 설치는 사용자가 고를 때만 하고, 묶음의 `everything\` 폴더에 라이선스 고지가 함께 들어 있어요.
 - Microsoft WebView2 SDK (.NET 10 묶음, BSD 형식 라이선스): 고지는 묶음의 `licenses\` 폴더에 있어요.
+
+## 사용 조건
+
+- 누구나 무료로 쓸 수 있어요. 개인 용도와 업무 용도 모두 괜찮아요.
+- 받은 묶음을 고치지 않은 그대로 다른 사람에게 무료로 전달해도 돼요.
+- 판매하거나, 유료 제품에 넣거나, 고친 것을 배포하는 것은 허락하지 않아요.
+- 전체 내용은 이 저장소와 묶음 안의 [LICENSE.txt](LICENSE.txt)에 있어요.
 
 ## 알아 두실 점
 
