@@ -1,0 +1,54 @@
+﻿Galpi Explorer 사용 조건
+========================
+
+Copyright © 2026 Seonggeun Moon. All rights reserved.
+
+1. 사용
+   누구나 이 프로그램을 무료로 쓸 수 있어요. 개인 용도와 업무 용도 모두 괜찮아요.
+
+2. 전달
+   받은 묶음(ZIP)을 고치지 않은 그대로, 이 파일과 함께 들어 있는 고지 파일을 빼지 않고,
+   다른 사람에게 무료로 전달할 수 있어요.
+
+3. 하면 안 되는 것
+   만든이의 허락 없이 이 프로그램을 판매하거나, 유료 제품이나 서비스에 넣어 배포하거나,
+   고치거나 분해한 것을 배포하면 안 돼요. 법이 허용하는 범위는 예외예요.
+
+4. 함께 들어 있는 다른 구성 요소
+   이 묶음에는 다른 곳에서 만든 구성 요소가 들어 있고, 각각 자기 라이선스를 따라요.
+   - .NET 런타임 (Microsoft, .NET Foundation): licenses\ 폴더의 dotnet-*.txt
+   - Microsoft WebView2 SDK (이 기능이 든 묶음에만): licenses\WebView2-LICENSE.txt
+   - Everything 설치 파일 (voidtools): everything\Everything-License.txt
+   위 1~3의 조건은 이 구성 요소들에는 적용되지 않아요.
+
+5. 보증과 책임
+   이 프로그램은 있는 그대로 제공돼요. 어떤 보증도 없어요. 프로그램을 쓰다가 생긴 문제나
+   손해(데이터 손실 포함)에 대해 만든이는 법이 허용하는 범위에서 책임지지 않아요.
+
+이 프로그램은 마이크로소프트와 관계가 없어요.
+
+
+Galpi Explorer License Terms (English)
+======================================
+
+Copyright © 2026 Seonggeun Moon. All rights reserved.
+
+1. Use. Anyone may use this software free of charge, for personal or business purposes.
+
+2. Redistribution. You may pass on the original, unmodified package (ZIP) to others free of
+   charge, provided this file and the included notice files are kept with it.
+
+3. Restrictions. Without the author's permission you may not sell this software, bundle it
+   with a paid product or service, or distribute modified or decompiled versions of it,
+   except to the extent permitted by applicable law.
+
+4. Third-party components. This package includes components made by others, each under its
+   own license: the .NET runtime (licenses\dotnet-*.txt), the Microsoft WebView2 SDK where
+   included (licenses\WebView2-LICENSE.txt), and the Everything installer by voidtools
+   (everything\Everything-License.txt). Sections 1 to 3 do not apply to those components.
+
+5. No warranty. THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE
+   EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGES ARISING FROM ITS USE,
+   INCLUDING LOSS OF DATA.
+
+This software is not affiliated with Microsoft.
